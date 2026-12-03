@@ -16,7 +16,7 @@ const EMPTY = 2;
 // solve locally this is roughly 30-40s of work — inside the 60s wall with
 // margin for a slower grading CPU. The per-puzzle shares below keep the run
 // inside the wall.
-const TOTAL_WORK = 1_000_000;
+const TOTAL_WORK = 500_000;
 
 // ---------------------------------------------------------------- puzzle I/O
 
